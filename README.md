@@ -4,6 +4,8 @@
 
 StandIn is a local-first privacy desk for using AI on confidential documents. It replaces people, organizations, locations, and structured identifiers with consistent tokens, checks the tokenized copy for leaks, and restores the real details in the AI's answer — all in the browser.
 
+AI coding agents wrote most of this project's implementation.
+
 Built as a proof of concept for the Devpost **Build With AI: Basics** hackathon.
 
 ![StandIn review screen](docs/screenshots/03-review-desktop.png)
